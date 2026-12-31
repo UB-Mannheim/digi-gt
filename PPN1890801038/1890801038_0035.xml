@@ -37,6 +37,16 @@
         </TextEquiv>
       </TextLine>
     </TextRegion>
+    <TextRegion id="eSc_textblock_ee33df22" type="drop-capital">
+      <Coords points="111,1221 389,1221 389,1500 111,1500"/>
+      <TextLine id="eSc_line_9143b878" >
+        <Coords points="111,1221 389,1221 389,1500 111,1500"/>
+        <Baseline points="111,1500 389,1500"/>
+        <TextEquiv>
+          <Unicode>Q</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_563a0703"  custom="structure {type:text;}">
       <Coords points="273,859 1047,897 1080,960 1036,993 1101,1010 1107,1101 972,1144 854,1155 788,1203 1058,1216 1112,1253 1096,1960 897,1998 880,2015 901,2048 890,2079 832,2079 816,2021 766,2009 129,2009 129,1442 140,1421 194,1437 306,1421 329,1378 356,1361 388,1372 389,1302 356,1328 313,1248 459,1220 459,1178 382,1111 221,1101 173,1122 135,1090 129,1016 167,971 178,897 273,859"/>
       <TextLine id="eSc_line_55cffff0" custom="structure {type:default;}">
@@ -61,10 +71,10 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_e40f70f7" custom="structure {type:default;}">
-        <Coords points="300,1220 298,1220 296,1220 172,1220 170,1220 168,1220 133,1232 133,1284 131,1309 1097,1309 1099,1290 1099,1246 987,1224 898,1224 898,1226 876,1244 707,1244 701,1240 659,1222 653,1222 612,1244 507,1244 450,1220 448,1220 336,1242 316,1258 312,1232 300,1222"/>
-        <Baseline points="135,1286 1100,1293"/>
+        <Coords points="389,1309 1097,1309 1099,1290 1099,1246 987,1224 898,1224 898,1226 876,1244 707,1244 701,1240 659,1222 653,1222 612,1244 507,1244 450,1220 448,1220 389,1232"/>
+        <Baseline points="389,1288 1100,1293"/>
         <TextEquiv>
-          <Unicode>QUoique dans ce petit Ou-</Unicode>
+          <Unicode>Uoique dans ce petit Ou-</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_fc9c988a" custom="structure {type:default;}">

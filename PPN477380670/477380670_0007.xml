@@ -6,6 +6,16 @@
         <LastChange>2022-07-26T10:29:21.095804+00:00</LastChange>
   </Metadata>
   <Page imageFilename="477380670_0007.jpg" imageWidth="2620" imageHeight="3440">
+    <TextRegion id="eSc_textblock_3ebaad96" type="drop-capital">
+      <Coords points="216,716 723,716 723,1182 216,1182"/>
+      <TextLine id="eSc_line_9427cbac" >
+        <Coords points="216,716 723,716 723,1182 216,1182"/>
+        <Baseline points="216,1182 723,1182"/>
+        <TextEquiv>
+          <Unicode>D</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_a67c515a"  >
       <Coords points="1602,351 1602,464 1419,489 1449,624 1380,670 1839,703 1870,779 1886,1138 1886,1409 1877,1429 1896,1834 1892,1834 1892,1756 1880,1756 1880,2229 1884,2229 1877,2788 1132,2803 969,2742 221,2727 206,1200 221,1177 587,1177 686,1131 703,1075 696,779 604,749 734,672 581,647 564,479 413,456 413,351 443,328"/>
       <TextLine id="eSc_line_debf99fb" >
@@ -51,15 +61,15 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_3fa52e7e" >
-        <Coords points="708,1123 1850,1100 1853,1080 1845,1026 705,1034 708,1092"/>
-        <Baseline points="709,1093 1855,1081"/>
+        <Coords points="714,1123 1850,1100 1853,1080 1845,1026 714,1034"/>
+        <Baseline points="714,1093 1855,1081"/>
         <TextEquiv>
           <Unicode>ſol ich zu dyr ruffen vber freuel/ vnd</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_87d9d2e4" >
-        <Coords points="1268,1089 1173,1106 703,1106 705,1183 1848,1178 1850,1155 1845,1100 1271,1089 1268,1089"/>
-        <Baseline points="707,1163 1851,1156"/>
+        <Coords points="1268,1089 1173,1106 718,1106 718,1183 1848,1178 1850,1155 1845,1100 1271,1089"/>
+        <Baseline points="718,1163 1851,1156"/>
         <TextEquiv>
           <Unicode>du wilt nicht helffen ? Warumb leſſe⸗</Unicode>
         </TextEquiv>

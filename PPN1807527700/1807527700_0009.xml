@@ -37,11 +37,21 @@
         </TextEquiv>
       </TextLine>
     </TextRegion>
+    <TextRegion id="eSc_textblock_e94c7924" type="drop-capital">
+      <Coords points="120,2914 978,2914 978,3600 120,3600"/>
+      <TextLine id="eSc_line_5e897129" >
+        <Coords points="120,2914 978,2914 978,3600 120,3600"/>
+        <Baseline points="120,3600 978,3600"/>
+        <TextEquiv>
+          <Unicode>A</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_ca221649"  >
       <Coords points="2527,3747 2496,4227 126,4164 115,3579 409,3556 126,3545 126,3495 816,3495 871,3409 840,3359 882,3325 882,3012 1522,2991 2412,2991 2779,3054 2790,3629 2695,3724"/>
       <TextLine id="eSc_line_e2a5250f" >
-        <Coords points="2256,2991 2216,2991 2177,2991 2138,2991 2126,2991 2063,3011 2039,2991 2020,2991 1992,2991 1945,3007 1925,2991 1901,2991 1862,2991 1791,3003 1748,2991 1744,2991 1705,2991 1665,2991 1626,2991 1586,2991 1547,2991 1535,2991 1504,3015 1504,3019 1417,3019 1382,2995 1330,2995 1267,3019 1248,3019 1106,3003 1074,3007 996,3007 956,3011 929,3011 913,3015 882,3113 882,3149 2457,3125 2461,3090 2453,3011 2279,2991 2256,2991"/>
-        <Baseline points="884,3117 1105,3104 2462,3094"/>
+        <Coords points="2256,2991 2216,2991 2177,2991 2138,2991 2126,2991 2063,3011 2039,2991 2020,2991 1992,2991 1945,3007 1925,2991 1901,2991 1862,2991 1791,3003 1748,2991 1744,2991 1705,2991 1665,2991 1626,2991 1586,2991 1547,2991 1535,2991 1504,3015 1504,3019 1417,3019 1382,2995 1330,2995 1267,3019 1248,3019 1106,3003 1074,3007 996,3007 956,3011 929,3011 913,3015 894,3075 894,3149 2457,3125 2461,3090 2453,3011 2279,2991"/>
+        <Baseline points="894,3116 1105,3104 2462,3094"/>
         <TextEquiv>
           <Unicode>Lſo hat es den Schoͤpffer der Natur</Unicode>
         </TextEquiv>
@@ -61,8 +71,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_5c690bf5" >
-        <Coords points="885,3243 2457,3220 2461,3188 2453,3109 882,3121 885,3200"/>
-        <Baseline points="887,3201 2157,3186 2462,3190"/>
+        <Coords points="895,3243 2457,3220 2461,3188 2453,3109 895,3121"/>
+        <Baseline points="895,3201 2157,3186 2462,3190"/>
         <TextEquiv>
           <Unicode>für guͦt angeſehen/ als er den zuͦkünfftigen zeyten</Unicode>
         </TextEquiv>
@@ -75,8 +85,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_f2d2aa68" >
-        <Coords points="885,3326 2449,3291 2453,3263 2445,3196 882,3216 885,3283"/>
-        <Baseline points="887,3285 2456,3266"/>
+        <Coords points="894,3326 2449,3291 2453,3263 2445,3196 894,3216"/>
+        <Baseline points="894,3285 2456,3266"/>
         <TextEquiv>
           <Unicode>grundtfeſten leget/ daß die Thier/ woͤlche er erſt⸗</Unicode>
         </TextEquiv>
@@ -96,8 +106,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_a8d4f97a" >
-        <Coords points="2425,3287 882,3298 885,3397 2457,3381 2461,3350 2457,3346 2425,3287"/>
-        <Baseline points="889,3369 2462,3354"/>
+        <Coords points="2425,3287 898,3298 898,3397 2457,3381 2461,3350 2457,3346"/>
+        <Baseline points="898,3369 2462,3354"/>
         <TextEquiv>
           <Unicode>lich dem tod vnd kranckhaiten vndterwürfflich/</Unicode>
         </TextEquiv>
@@ -110,8 +120,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_18a425b6" >
-        <Coords points="1021,3490 1023,3490 1113,3477 1330,3487 1401,3472 1409,3472 1554,3485 2446,3461 2446,3435 2438,3367 884,3377 887,3474"/>
-        <Baseline points="887,3453 2446,3435"/>
+        <Coords points="896,3475 1021,3490 1023,3490 1113,3477 1330,3487 1401,3472 1409,3472 1554,3485 2446,3461 2446,3435 2438,3367 896,3377"/>
+        <Baseline points="896,3453 2446,3435"/>
         <TextEquiv>
           <Unicode>darzuͦ an zal gar wenig geſchaffenn het/ durch die</Unicode>
         </TextEquiv>
@@ -131,8 +141,8 @@
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_43a6162e" >
-        <Coords points="885,3586 2457,3554 2461,3519 2449,3452 882,3456"/>
-        <Baseline points="888,3545 2464,3520"/>
+        <Coords points="896,3586 2457,3554 2461,3519 2449,3452 896,3456"/>
+        <Baseline points="896,3545 2464,3520"/>
         <TextEquiv>
           <Unicode>gebaͤrung junge ſolten zeügen/ daher aines jeykli⸗</Unicode>
         </TextEquiv>

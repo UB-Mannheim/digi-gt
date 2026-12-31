@@ -37,6 +37,16 @@
         </TextEquiv>
       </TextLine>
     </TextRegion>
+    <TextRegion id="eSc_textblock_dbedb68d" type="drop-capital">
+      <Coords points="169,3010 1151,3010 1151,3807 169,3807"/>
+      <TextLine id="eSc_line_a32a9bdb" >
+        <Coords points="169,3010 1151,3010 1151,3807 169,3807"/>
+        <Baseline points="169,3807 1151,3807"/>
+        <TextEquiv>
+          <Unicode>D</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_e3daee0b"  >
       <Coords points="960,3159 1024,3181 1120,3171 1173,3060 2669,3080 2720,3344 2730,3807 2994,3840 3014,3969 2973,4030 2743,4020 2689,4152 2476,4233 2066,4223 1992,4172 344,4162 334,3800 365,3718 324,3706 324,3617 466,3594 425,3485 496,3473 466,3435 537,3371 486,3341 527,3290 496,3280 507,3212 646,3181 628,3121 831,3060 960,3080 991,3100"/>
       <TextLine id="eSc_line_823c3b36" >
