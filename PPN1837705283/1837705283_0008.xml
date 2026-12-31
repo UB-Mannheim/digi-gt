@@ -6,6 +6,16 @@
         <LastChange>2023-03-21T13:21:14.761705+00:00</LastChange>
   </Metadata>
   <Page imageFilename="1837705283_0008.jpg" imageWidth="2628" imageHeight="3728">
+    <TextRegion id="eSc_textblock_8b76d6c0" type="drop-capital">
+      <Coords points="352,1058 706,1058 706,1432 352,1432"/>
+      <TextLine id="eSc_line_2d47cb51" >
+        <Coords points="352,1058 706,1058 706,1432 352,1432"/>
+        <Baseline points="352,1432 706,1432"/>
+        <TextEquiv>
+          <Unicode>D</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_54cbec4f"  custom="structure {type:text;}">
       <Coords points="1226,729 1821,729 1929,778 1929,876 1863,894 1830,1008 1796,1027 1821,1060 1821,1323 1705,1458 1697,1605 1639,1696 1589,1714 1548,1814 1523,2218 1631,2311 1664,2532 1614,2599 1533,2624 1515,2682 1624,2808 1772,2833 1796,2874 1780,2938 1658,2972 1597,3040 1606,3104 1639,3106 1672,3164 1664,3212 1614,3245 1442,3237 1365,3154 1258,3137 364,3121 348,3054 348,1449 373,1391 453,1400 522,1342 652,1358 679,1331 644,1240 538,1248 487,1157 414,1157 381,1190 381,1068 389,1110 437,1110 489,1027 437,917 373,934 364,762 431,737 1226,729"/>
       <TextLine id="eSc_line_5e868220" custom="structure {type:default;}">
